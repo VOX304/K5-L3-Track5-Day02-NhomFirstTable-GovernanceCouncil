@@ -1,7 +1,7 @@
 # TEAM · Track 5 · Day 02
 
-- **Tên nhóm**
-- **Lớp**
+- **Tên nhóm:** NhomFirstTable
+- **Lớp:** K5 · L3 · Track 5
 
 ## Thành viên và phân công
 
@@ -9,12 +9,22 @@
 
 | STT | Tên GitHub | Họ và tên (bản riêng) | MSSV (bản riêng) | Vai trong phiên họp | Phần việc phụ trách |
 |---:|---|---|---|---|---|
-| 1 | | | | | |
-| 2 | | | | | |
+| 1 | @Dpduc | | | Chủ tịch hội đồng (trưởng văn phòng governance) | |
+| 2 | @Vox304 | | | Trưởng Marketing | |
+| 3 | @congcoderht | | | Trưởng khối Vận hành (owner dữ liệu chuyến đi) | |
+| 4 | @thangdktd | | | Steward dữ liệu chuyến đi | |
+| 5 | @vinhnk2753-blip | | | DPO (nhân sự bảo vệ dữ liệu cá nhân) | Rà soát khía cạnh bảo vệ dữ liệu cá nhân (DPIA, danh mục dữ liệu nhạy cảm theo Nghị định 356/2025) trong phiên hội đồng MKT-07 |
+| 6 | @rollingthunder02 | | | Trưởng Data Engineering (custodian) | |
+| 7 | @DuyNoNguyen | | | Quan sát viên | |
 
 ## INDIVIDUAL
 
 Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình đã làm cùng một điều mình học được. Bài reflection cá nhân nộp riêng trên LMS.
+
+### @vinhnk2753-blip
+
+- **Phần tôi đã đóng góp:** Giữ vai DPO trong phiên hội đồng MKT-07; góp ý về bảo vệ dữ liệu cá nhân (nhắc yêu cầu đánh giá tác động DPIA và kiểm tra lịch sử chuyến đi theo danh mục dữ liệu nhạy cảm của Nghị định 356/2025) và rà soát điểm còn thiếu về căn cứ pháp lý trong biên bản.
+- **Điều tôi học được:** Một bộ chính sách dữ liệu tốt là chưa đủ cho governance; cần gắn rõ tầng quyết định, đúng một chức danh người ký (A), căn cứ pháp lý cụ thể và cơ chế thực thi, giám sát có chỉ số đo.
 
 ### @ten-github
 
