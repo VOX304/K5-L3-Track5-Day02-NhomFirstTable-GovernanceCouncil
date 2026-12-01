@@ -14,7 +14,7 @@
 | 3 | @congcoderht | | | Trưởng khối Vận hành (owner dữ liệu chuyến đi) | |
 | 4 | @thangdktd | | | Steward dữ liệu chuyến đi | |
 | 5 | @vinhnk2753-blip | | | DPO (nhân sự bảo vệ dữ liệu cá nhân) | Rà soát khía cạnh bảo vệ dữ liệu cá nhân (DPIA, danh mục dữ liệu nhạy cảm theo Nghị định 356/2025) trong phiên hội đồng MKT-07 |
-| 6 | @rollingthunder02 | | | Trưởng Data Engineering (custodian) | |
+| 6 | @rollingthunder02 | | | Trưởng Data Engineering (custodian) | Trả lời câu hỏi kỹ thuật về tạo được phân khúc ngay trong công cụ SMS, không cần xuất bảng thô. Lọc được những khách đã bật đồng ý. Mất khoảng 3 ngày và triển khai được, không quyết thay.|
 | 7 | @DuyNoNguyen | | | Quan sát viên | |
 
 ## INDIVIDUAL
@@ -25,6 +25,11 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 - **Phần tôi đã đóng góp:** Giữ vai DPO trong phiên hội đồng MKT-07; góp ý về bảo vệ dữ liệu cá nhân (nhắc yêu cầu đánh giá tác động DPIA và kiểm tra lịch sử chuyến đi theo danh mục dữ liệu nhạy cảm của Nghị định 356/2025) và rà soát điểm còn thiếu về căn cứ pháp lý trong biên bản.
 - **Điều tôi học được:** Một bộ chính sách dữ liệu tốt là chưa đủ cho governance; cần gắn rõ tầng quyết định, đúng một chức danh người ký (A), căn cứ pháp lý cụ thể và cơ chế thực thi, giám sát có chỉ số đo.
+
+### @rollingthunder02
+
+- **Phần tôi đã đóng góp:** Giữ vai Trưởng Data Engineering (custodian) trong phiên hội đồng MKT-07; trình bày phương án kỹ thuật an toàn (tạo phân khúc trực tiếp trên công cụ SMS không cần xuất bảng thô, lọc đúng hành khách đã bật đồng ý, ước tính triển khai khoảng 3 ngày), đồng thời góp ý các điều kiện kỹ thuật kiểm tra được cho biên bản và rà soát vai trò của DE trong bảng RACI.
+- **Điều tôi học được:** Đội kỹ thuật (custodian) có trách nhiệm cung cấp phương án thực thi an toàn và thiết kế rào chắn kỹ thuật, không quyết định thay chủ sở hữu dữ liệu (Owner) hay Hội đồng; chỉ triển khai hệ thống khi đã có đúng một chức danh người ký (A), căn cứ rõ ràng và chỉ số giám sát đo được.
 
 ### @ten-github
 
