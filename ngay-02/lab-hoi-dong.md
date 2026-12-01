@@ -63,7 +63,7 @@ TGĐ tổng giám đốc · CT HĐ chủ tịch hội đồng dữ liệu · TK 
 | --- | --- | --- |
 | Tách đúng hai tầng | 2 | Đã phân tách đúng thẩm quyền: Phần A (dùng nội bộ) thuộc tầng Owner, Phần B (đưa ra ngoài) thuộc tầng Hội đồng dữ liệu. |
 | Mỗi quyết định một người ký | 2 | Cả hai biên bản đều ghi duy nhất một chức danh ở dòng A (Phần A: Trưởng khối Vận hành; Phần B: Chủ tịch hội đồng dữ liệu). |
-| Căn cứ pháp lý cho Phần B | 2 | Đã viện dẫn Nghị định 356/2025 và từ chối việc bán danh sách dữ liệu hành trình cho đối tác bảo hiểm (Lưu ý: nếu trong Biên bản 0003 mới chỉ ghi chung về điều kiện chia sẻ mà chưa nhấn mạnh từ khóa "cấm mua bán dữ liệu cá nhân", bạn nên bổ sung cụm từ "nghiêm cấm mua bán dữ liệu cá nhân" vào ô Căn cứ pháp lý của Biên bản 0003 để đạt trọn vẹn 2 điểm). |
-| Điều kiện cho Phần A | 2 | Đã đưa ra 4 điều kiện cụ thể, đo lường được (lọc 7% SĐT lỗi, chỉ dùng tệp ~55% opt-in, biến nhị phân 0-1, hoàn tất DPIA trước 15/12/2027) và có ngày xem lại rõ ràng (2028-01-15). |
+| Căn cứ pháp lý cho Phần B | 2 | Đã viện dẫn Nghị định 356/2025 về dữ liệu nhạy cảm, điều kiện chia sẻ dữ liệu cho bên thứ ba, yêu cầu DPIA và từ chối đề xuất bán danh sách dữ liệu hành trình cho đối tác bảo hiểm. |
+| Điều kiện cho Phần A | 2 | Đã đưa ra 4 điều kiện cụ thể, đo lường được (lọc 7% SĐT lỗi, chỉ dùng tệp ~55% opt-in, biến nhị phân 0-1, hoàn tất DPIA trước 15/12/2027) và có ngày xem lại rõ ràng (2027-03-31). |
 | RACI 5 quyết định | 2 | Cả 5/5 dòng đều xác định duy nhất một vai trò A và phân bổ đúng người thực hiện (R), tham vấn (C), thông báo (I) theo đúng thẩm quyền từng khối. |
 | Tổng | 10/10 | |

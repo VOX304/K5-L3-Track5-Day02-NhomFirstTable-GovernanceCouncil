@@ -15,7 +15,7 @@
 | 4 | @thangdktd | | | Steward dữ liệu chuyến đi | Đánh giá chất lượng, ý nghĩa và mức độ phù hợp của dữ liệu chuyến đi đối với đề xuất MKT-07; cung cấp thông tin về chất lượng số điện thoại, trạng thái consent và rủi ro tiết lộ địa chỉ cá nhân; đề xuất các điều kiện kiểm soát dữ liệu trước khi sử dụng.|
 | 5 | @vinhnk2753-blip | | | DPO (nhân sự bảo vệ dữ liệu cá nhân) | Rà soát khía cạnh bảo vệ dữ liệu cá nhân (DPIA, danh mục dữ liệu nhạy cảm theo Nghị định 356/2025) trong phiên hội đồng MKT-07 |
 | 6 | @rollingthunder02 | | | Trưởng Data Engineering (custodian) | Trả lời câu hỏi kỹ thuật về tạo được phân khúc ngay trong công cụ SMS, không cần xuất bảng thô. Lọc được những khách đã bật đồng ý. Mất khoảng 3 ngày và triển khai được, không quyết thay.|
-| 7 | @DuyNoNguyen | | | Quan sát viên | |
+| 7 | @DuyNoNguyen | | | Quan sát viên | Quan sát toàn bộ phiên hội đồng MKT-07, ghi chép diễn biến và hoàn thiện phiếu chấm quan sát viên (5 tiêu chí/10 điểm) để nhóm tự soát biên bản và RACI; rà soát hình thức nộp bài (sửa định dạng ngày xem lại) và cập nhật 3 tệp biên bản/phiên họp lên repo. |
 
 ## INDIVIDUAL
 
@@ -35,6 +35,11 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 - **Phần tôi đã đóng góp** Cung cấp ba bằng chứng: 7% số điện thoại sai định dạng, trường consent chỉ có từ tháng 3/2026 với khoảng 55% khách đã bật, nguy cơ lộ địa chỉ nhà và nơi làm việc. Đề xuất phê duyệt có điều kiện đối với phần A và không chấp thuận phần B theo phương án hiện tại.
 - **Điều tôi học được** Dữ liệu có sẵn và đúng định dạng không đồng nghĩa với dữ liệu được phép sử dụng. Steward có quyền quyết định quy tắc chất lượng và định nghĩa dữ liệu trong phạm vi tiêu chuẩn đã được phê duyệt, nhưng không quyết định thay Owner về mục đích sử dụng. Các yêu cầu về chất lượng và quyền riêng tư cần được chuyển thành những control có thể kiểm tra, đo lường và giám sát.
+
+### @DuyNoNguyen
+
+- **Phần tôi đã đóng góp:** Giữ vai Quan sát viên trong phiên hội đồng MKT-07; theo dõi diễn biến, hoàn thiện phiếu chấm quan sát viên để nhóm tự rà soát 5 tiêu chí (tách hai tầng, đúng một chức danh ký A, căn cứ pháp lý Phần B, điều kiện đo lường được Phần A và RACI 5 quyết định); rà soát lỗi hình thức theo bộ kiểm tra tự động và đưa 3 tệp (`0002`, `0003`, `ngay-02/lab-hoi-dong.md`) lên repo nhóm.
+- **Điều tôi học được:** Quan sát phiên họp từ bên ngoài cho thấy rõ ranh giới giữa các tầng quyết định và tín hiệu leo thang; một quyết định governance chỉ vận hành được khi có đúng một chức danh ký (A), căn cứ pháp lý trích rõ ràng, điều kiện đo được và ngày xem lại cụ thể thay vì đồng thuận chung chung.
 
 ### @ten-github
 
