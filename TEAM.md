@@ -12,7 +12,7 @@
 | 1 | @Dpduc | | | Chủ tịch hội đồng (trưởng văn phòng governance) | |
 | 2 | @Vox304 | | | Trưởng Marketing | |
 | 3 | @congcoderht | | | Trưởng khối Vận hành (owner dữ liệu chuyến đi) | |
-| 4 | @thangdktd | | | Steward dữ liệu chuyến đi | Đánh giá chất lượng, ý nghĩa và mức độ phù hợp của dữ liệu chuyến đi đối với đề xuất MKT-07; cung cấp thông tin về chất lượng số điện thoại, trạng thái consent và rủi ro tiết lộ địa chỉ cá nhân; đề xuất các điều kiện kiểm soát dữ liệu trước khi sử dụng.|
+| 4 | @thangdktd |Nguyễn Hồng Thắng |2A202603829 | Steward dữ liệu chuyến đi | Đánh giá chất lượng, ý nghĩa và mức độ phù hợp của dữ liệu chuyến đi đối với đề xuất MKT-07; cung cấp thông tin về chất lượng số điện thoại, trạng thái consent và rủi ro tiết lộ địa chỉ cá nhân; đề xuất các điều kiện kiểm soát dữ liệu trước khi sử dụng.|
 | 5 | @vinhnk2753-blip | | | DPO (nhân sự bảo vệ dữ liệu cá nhân) | Rà soát khía cạnh bảo vệ dữ liệu cá nhân (DPIA, danh mục dữ liệu nhạy cảm theo Nghị định 356/2025) trong phiên hội đồng MKT-07 |
 | 6 | @rollingthunder02 | | | Trưởng Data Engineering (custodian) | Trả lời câu hỏi kỹ thuật về tạo được phân khúc ngay trong công cụ SMS, không cần xuất bảng thô. Lọc được những khách đã bật đồng ý. Mất khoảng 3 ngày và triển khai được, không quyết thay.|
 | 7 | @DuyNoNguyen | | | Quan sát viên | Quan sát toàn bộ phiên hội đồng MKT-07, ghi chép diễn biến và hoàn thiện phiếu chấm quan sát viên (5 tiêu chí/10 điểm) để nhóm tự soát biên bản và RACI; rà soát hình thức nộp bài (sửa định dạng ngày xem lại) và cập nhật 3 tệp biên bản/phiên họp lên repo. |
